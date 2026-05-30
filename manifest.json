@@ -1,0 +1,12 @@
+{
+  "name": "NutriTrack 🥗",
+  "short_name": "NutriTrack",
+  "description": "AI-powered nutrition tracker with vitamin & mineral goal tracking",
+  "start_url": "NutriTrack.html",
+  "display": "standalone",
+  "background_color": "#FAF3E0",
+  "theme_color": "#1B4332",
+  "icons": [
+    { "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='80'%3E🥗%3C/text%3E%3C/svg%3E", "sizes": "192x192", "type": "image/svg+xml" }
+  ]
+}
